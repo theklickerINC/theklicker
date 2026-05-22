@@ -1,0 +1,6 @@
+{
+  "name": "The Klicker",
+  "description": "An AI-powered e-commerce electronic shopping and product comparison platform featuring smart comparison, AI product intelligence, and price matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
